@@ -1,10 +1,10 @@
-// SPDX-License_Identifier: GPL-0.2-only
+// SPDX-License-Identifier: GPL-2.0-only
 /* taskdtl module : prints as many details as possible regarding the giventask.
  * Copyright (c) 2026 D'Orus Tsitera. All Rights Reserved.
  *
  *Tested with kernel v6.18.37
  *
- * */
+ */
 #define pr_fmt(fmt) "%s:%s(): " fmt, KBUILD_MODNAME, __func__
 
 #include "linux/moduleparam.h"

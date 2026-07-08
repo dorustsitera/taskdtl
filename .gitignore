@@ -25,3 +25,4 @@ modules.order
 .clangd/
 .clang-format
 compile_commands.json
+.checkpatch-camelcase.git. 
